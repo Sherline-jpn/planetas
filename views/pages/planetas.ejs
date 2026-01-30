@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Solar</title>
+    <style>
+        body {
+            text-align: center; /* Centra el h1 y el texto general */
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        /* Contenedor para alinear los planetas en una fila y centrados */
+        .planetas-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; /* Para que se ajusten si la pantalla es pequeña */
+            gap: 20px;       /* Espacio entre cada planeta */
+            margin-top: 20px;
+        }
+
+        .planetas-container a {
+            text-decoration: none;
+            color: #2980b9;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .planetas-container a:hover {
+            color: #e67e22; /* Cambia de color al pasar el mouse */
+        }
+    </style>
+</head>
+
+<body>
+    <h1>SISTEMA SOLAR</h1>
+    <p>Mi primer archivo HTML</p>
+
+    <div class="planetas-container">
+        <a href="/mercurio">Mercurio</a>
+        <a href="/venus">Venus</a>
+        <a href="/tierra">Tierra</a>
+        <a href="/marte">Marte</a>
+        <a href="/jupiter">Jupiter</a>
+        <a href="/saturno">Saturno</a>
+        <a href="/urano">Urano</a>
+        <a href="/neptuno">Neptuno</a>
+    </div>
+</body>
+
+</html>
